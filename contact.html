@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Edmond</title>
+  <link rel="stylesheet" href="style.css" /> 
+  <link rel="icon" type="image/png" href="images/e logo1.png">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Edmond</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero small">
+      <h2>Contact</h2>
+      <p>If you want to reach me, email: <a href="mailto:e123okoampa@gmail.com">e123okoampa@gmail</a></p>
+
+      <form class="contact-form" action="mailto:e123okoampa@gmail.com" method="get" enctype="text/plain" aria-label="Contact form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn" type="submit">Send (opens your email)</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Edmond</p>
+    </div>
+  </footer>
+</body>
+</html>
